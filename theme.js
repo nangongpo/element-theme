@@ -5,7 +5,7 @@ const configPath = './element-variables.scss'
 const outPath = './theme'
 
 // 生成样式变量文件， $--breakpoints-spec变量中的引号记得删除
-// et.init(configPath)
+et.init(configPath)
 
 // 实时编译模式
 // et.watch({

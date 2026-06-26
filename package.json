@@ -44,7 +44,8 @@
     "gulp-clean-css": "^4.3.0",
     "gulp-sass": "^6.0.1",
     "ora": "^5.4.1",
-    "sass": "^1.25.0"
+    "sass": "^1.25.0",
+    "wawoff2": "^2.0.1"
   },
   "devDependencies": {
     "element-theme-chalk": "^2.0.0"

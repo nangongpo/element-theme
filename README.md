@@ -19,6 +19,7 @@
       'xl-only': (min-width: $--xl),
     );
     ```
+  - element-theme-replace从2.0.10版本开始，提取字体时会生成element-icons.woff2, 同步更新@font-face规则
 
 # element-theme
 [![Build Status](https://travis-ci.org/ElementUI/element-theme.svg?branch=master)](https://travis-ci.org/ElementUI/element-theme)
