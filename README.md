@@ -44,16 +44,26 @@ npm i element-theme-chalk -D
 npm i https://github.com/ElementUI/theme-chalk -D
 ```
 
+You can also install another theme package instead of `element-theme-chalk`, as long as it keeps the same directory structure as `element-theme-chalk`, for example:
+```text
+your-theme-package/
+└── src/
+    ├── common/var.scss
+    ├── fonts/
+    ├── icon.scss
+    └── *.scss
+```
+
 ## CLI
 ```shell
 # init variables file
-et --init [file path]
+et --init [file path] [--theme theme package name]
 
 # watch then build
-et --watch [--config variable file path] [--out theme path]
+et --watch [--config variable file path] [--out theme path] [--theme theme package name]
 
 # build
-et [--config variable file path] [--out theme path] [--minimize]
+et [--config variable file path] [--out theme path] [--theme theme package name] [--minimize]
 ```
 
 ## Node API
@@ -63,7 +73,8 @@ import et from 'element-theme-replace'
 // watch mode
 et.watch({
   config: 'variables/path',
-  out: 'output/path'
+  out: 'output/path',
+  theme: 'element-theme-chalk'
 })
 
 // build
@@ -71,6 +82,7 @@ et.run({
   debug: false, // 关闭警告信息
   config: 'variables/path',
   out: 'output/path',
+  theme: 'element-theme-chalk',
   minimize: true
 })
 ```
@@ -81,6 +93,11 @@ Variable file path, default `./element-variables.scss`.
 
 ### out
 Theme output path, default `./theme`.
+
+### theme
+Theme package name, default `element-theme-chalk`.
+
+You can pass another installed theme package to replace `element-theme-chalk`, but the package must use the same directory structure as `element-theme-chalk`. The tool reads `src/common/var.scss`, compiles `src/*.scss`, rewrites `src/icon.scss`, and copies files from `src/fonts`.
 
 ### minimize
 Compressed file.

@@ -38,7 +38,7 @@
     "element-theme-chalk": "*"
   },
   "dependencies": {
-    "commander": "^2.9.0",
+    "commander": "^10.0.0",
     "gulp": "^5.0.1",
     "gulp-autoprefixer": "^8.0.0",
     "gulp-clean-css": "^4.3.0",

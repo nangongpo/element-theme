@@ -15,6 +15,7 @@ et.init(configPath)
 
 // 编译
 et.run({
+  theme: 'element-theme-chalk', // 默认值，可以换成跟element-theme-chalk目录结构相同的主题
   debug: false, // 关闭警告信息
   config: configPath, // 配置参数文件路径 默认`./element-variables.scss`
   out: outPath, // 输出目录 默认`./theme`
