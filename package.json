@@ -3,8 +3,8 @@
   "version": "2.0.11",
   "description": "Theme generator cli tool for Element",
   "bin": {
-    "element-theme": "./bin/element-theme",
-    "et": "./bin/element-theme"
+    "element-theme": "./bin/element-theme.mjs",
+    "et": "./bin/element-theme.mjs"
   },
   "files": [
     "bin",
